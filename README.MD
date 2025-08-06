@@ -1,8 +1,6 @@
-# The Elevate Labs
-
-A modern, responsive landing page for a fictional tech company — **The Elevate Labs**.  
-Built using **HTML** and **CSS**, it features a clean layout, animated hero section, and responsive design.
-
+## To-Do List Web App
+A responsive and dynamic To-Do List application built using HTML, CSS, and Vanilla JavaScript.
+Users can add, delete, and mark tasks as completed in real-time without any page reload.
 ---
 
 ##  Features
@@ -25,10 +23,15 @@ Built using **HTML** and **CSS**, it features a clean layout, animated hero sect
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/the-elevate-labs.git
+   git clone https://github.com/aditibhatt04/TASK-2
 
 ##  Preview
 
 _![Website Preview](./ss1.png)
 _![Website Preview](./ss2.png)
 _![Website Preview](./ss3.png)
+
+
+##  Author
+
+**Aditi Bhatt** — Frontend Developer 
